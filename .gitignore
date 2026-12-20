@@ -1,0 +1,56 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Jupyter & Colab checkpoints
+.ipynb_checkpoints/
+
+# Environment variables & secrets
+.env
+.env.*
+*.secrets
+.streamlit/secrets.toml
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Data files (keep folder structure via .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+*.csv
+*.zip
+!reports/model_comparison.csv
+
+# Large model weights & artifacts (keep folder structure via .gitkeep)
+models/bilstm/*
+!models/bilstm/.gitkeep
+models/distilbert/*
+!models/distilbert/.gitkeep
+*.h5
+*.keras
+*.weights.h5
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Logs
+*.log
