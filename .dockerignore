@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.git/
+.gitignore
+data/
+notebooks/
+reports/
+ui/
+src/
+models/bilstm/
+*.zip
+*.csv
+.env
+.streamlit/
