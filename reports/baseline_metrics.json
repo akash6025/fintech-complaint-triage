@@ -1,0 +1,120 @@
+{
+  "model_name": "TF-IDF + Logistic Regression",
+  "tier": "Tier 1 (Baseline)",
+  "environment": "Local CPU",
+  "num_test_samples": 2036,
+  "accuracy": 0.8448,
+  "macro_f1": 0.8195,
+  "weighted_f1": 0.8472,
+  "avg_latency_ms": 0.9534,
+  "p95_latency_ms": 1.4202,
+  "classes": [
+    "Checking or savings account",
+    "Credit card",
+    "Credit reporting",
+    "Debt collection",
+    "Money transfer/virtual currency",
+    "Mortgage"
+  ],
+  "confusion_matrix": [
+    [
+      356,
+      37,
+      2,
+      5,
+      56,
+      0
+    ],
+    [
+      42,
+      396,
+      6,
+      12,
+      21,
+      1
+    ],
+    [
+      1,
+      0,
+      54,
+      9,
+      0,
+      0
+    ],
+    [
+      6,
+      23,
+      28,
+      588,
+      2,
+      7
+    ],
+    [
+      37,
+      9,
+      0,
+      3,
+      164,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      2,
+      0,
+      162
+    ]
+  ],
+  "classification_report": {
+    "Checking or savings account": {
+      "precision": 0.8018018018018018,
+      "recall": 0.7807017543859649,
+      "f1-score": 0.7911111111111111,
+      "support": 456.0
+    },
+    "Credit card": {
+      "precision": 0.8461538461538461,
+      "recall": 0.8284518828451883,
+      "f1-score": 0.8372093023255814,
+      "support": 478.0
+    },
+    "Credit reporting": {
+      "precision": 0.5934065934065934,
+      "recall": 0.84375,
+      "f1-score": 0.6967741935483871,
+      "support": 64.0
+    },
+    "Debt collection": {
+      "precision": 0.9499192245557351,
+      "recall": 0.8990825688073395,
+      "f1-score": 0.9238020424194815,
+      "support": 654.0
+    },
+    "Money transfer/virtual currency": {
+      "precision": 0.6748971193415638,
+      "recall": 0.7663551401869159,
+      "f1-score": 0.7177242888402626,
+      "support": 214.0
+    },
+    "Mortgage": {
+      "precision": 0.9473684210526315,
+      "recall": 0.9529411764705882,
+      "f1-score": 0.9501466275659824,
+      "support": 170.0
+    },
+    "accuracy": 0.8447937131630648,
+    "macro avg": {
+      "precision": 0.802257834385362,
+      "recall": 0.8452137537826662,
+      "f1-score": 0.8194612609684677,
+      "support": 2036.0
+    },
+    "weighted avg": {
+      "precision": 0.8520574509030818,
+      "recall": 0.8447937131630648,
+      "f1-score": 0.8471565431266038,
+      "support": 2036.0
+    }
+  }
+}
