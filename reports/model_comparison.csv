@@ -1,0 +1,4 @@
+tier,model_name,environment,num_test_samples,accuracy,macro_f1,weighted_f1,avg_latency_ms,p95_latency_ms
+Tier 1 (Baseline),TF-IDF + Logistic Regression,Local CPU,2036,0.8448,0.8195,0.8472,0.9534,1.4202
+Tier 2 (Deep Learning),BiLSTM (TensorFlow/Keras),Google Colab (T4 GPU),2036,0.777,0.7302,0.779,41.5735,60.7151
+Tier 3 (Production),DistilBERT (distilbert-base-uncased),Google Colab (T4 GPU),2036,0.835,0.7945,0.8339,169.6976,440.3384
